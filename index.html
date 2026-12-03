@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Akshaya Garments — Product Catalog</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand" id="brand-home-link">
+        <h1 class="brand-name" id="company-name">Akshaya Garments</h1>
+        <p class="brand-about" id="company-about">We have 30 years experience in the field of garments</p>
+      </a>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Home View: Simple scrollable catalog showing 1 image per product -->
+    <section id="home-view" aria-label="Product Catalog">
+      <div class="toolbar">
+        <h2 class="section-title">Products <span class="count-badge" id="product-count"></span></h2>
+      </div>
+      <div id="product-grid" class="product-grid"></div>
+      <p id="empty-state" class="empty-state hidden">No products available right now.</p>
+    </section>
+
+    <!-- Product Detail View: Scrollable variants + description + WhatsApp enquiry -->
+    <section id="detail-view" class="hidden" aria-label="Product Details">
+      <div class="detail-top-bar">
+        <button type="button" id="back-button" class="back-btn">&larr; All Products</button>
+      </div>
+
+      <article class="detail-header">
+        <h2 id="detail-title" class="detail-title"></h2>
+        <p id="detail-variant-count" class="detail-meta"></p>
+        <div id="detail-description" class="detail-description"></div>
+
+        <div class="detail-actions">
+          <a id="detail-whatsapp-btn" class="whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer">
+            <span class="wa-icon" aria-hidden="true">&#9993;</span>
+            Enquire via WhatsApp
+          </a>
+        </div>
+      </article>
+
+      <div class="variants-section">
+        <h3 class="variants-heading">Available Variants</h3>
+        <div id="variants-list" class="variants-list"></div>
+      </div>
+
+      <div class="detail-bottom-cta">
+        <a id="detail-whatsapp-btn-bottom" class="whatsapp-btn" href="#" target="_blank" rel="noopener noreferrer">
+          Enquire via WhatsApp
+        </a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="footer-year"></span> <span id="footer-company">Akshaya Garments</span></p>
+    </div>
+  </footer>
+
+  <!-- PRODUCT_DATA_START -->
+  <script id="product-data" type="application/json">
+{
+  "company": {
+    "name": "Akshaya Garments",
+    "about": "Based out of Tirupur, we have three Registered brands \"Live Reporter\", \"M-One\" and \"Back Stitch\". We have 30+ years of experience in the field of garments manufacturing. All our products are of atmost quality. We supply our products to wholesalers and retailers across india.",
+    "whatsapp": "919566422232"
+  },
+  "generated_at": "2026-12-03T13:10:07",
+  "total_products": 3,
+  "products": [
+    {
+      "id": "lr-mens-mars-collar",
+      "name": "LR Mens Mars Collar",
+      "description": "Style : Mens Collar T-shirt - with jacquard collar \nFabric : Mars (100% wicking poly)\nSize : M to XXL & 3XL - 5XL\nRatio : 2:2:2:2 & 2:2:2\nMOQ : 40PC",
+      "cover_image": "PRODUCTS/LR Mens Mars Collar/1.jpeg",
+      "images": [
+        "PRODUCTS/LR Mens Mars Collar/1.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/2.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/3.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/4.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/5.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/6.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/7.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/8.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/9.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/10.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/11.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/12.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/13.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/14.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/15.jpeg"
+      ],
+      "variant_count": 15
+    },
+    {
+      "id": "m-one-ladies-3-4th-3xl-5xl",
+      "name": "M-one ladies 3 4th 3XL-5XL",
+      "description": "Style : ladies 3/4th \nFabric : 100% cotton loop knit\nSize : 3XL to 5XL \nRatio : 2:2:2\nMOQ : 27(24+3) pcs",
+      "cover_image": "PRODUCTS/M-one ladies 3 4th 3XL-5XL/2.jpeg",
+      "images": [
+        "PRODUCTS/M-one ladies 3 4th 3XL-5XL/2.jpeg",
+        "PRODUCTS/M-one ladies 3 4th 3XL-5XL/3.jpeg",
+        "PRODUCTS/M-one ladies 3 4th 3XL-5XL/5.jpeg",
+        "PRODUCTS/M-one ladies 3 4th 3XL-5XL/6.jpeg",
+        "PRODUCTS/M-one ladies 3 4th 3XL-5XL/7.jpeg"
+      ],
+      "variant_count": 5
+    },
+    {
+      "id": "m-one-ladies-3-4th-m-xxl",
+      "name": "M-one ladies 3 4th M-XXL",
+      "description": "Style : ladies 3/4th \nFabric : 100% cotton loop knit\nSize : M to XXL \nRatio : 2:2:2:2\nMOQ : 35(32+3) pcs",
+      "cover_image": "PRODUCTS/M-one ladies 3 4th M-XXL/1.jpeg",
+      "images": [
+        "PRODUCTS/M-one ladies 3 4th M-XXL/1.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/2.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/3.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/4.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/5.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/6.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/7.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/8.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/9.jpeg"
+      ],
+      "variant_count": 9
+    }
+  ]
+}
+  </script>
+  <!-- PRODUCT_DATA_END -->
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,67 @@
+{
+  "company": {
+    "name": "Akshaya Garments",
+    "about": "Based out of Tirupur, we have three Registered brands \"Live Reporter\", \"M-One\" and \"Back Stitch\". We have 30+ years of experience in the field of garments manufacturing. All our products are of atmost quality. We supply our products to wholesalers and retailers across india.",
+    "whatsapp": "919566422232"
+  },
+  "generated_at": "2026-12-03T13:10:07",
+  "total_products": 3,
+  "products": [
+    {
+      "id": "lr-mens-mars-collar",
+      "name": "LR Mens Mars Collar",
+      "description": "Style : Mens Collar T-shirt - with jacquard collar \nFabric : Mars (100% wicking poly)\nSize : M to XXL & 3XL - 5XL\nRatio : 2:2:2:2 & 2:2:2\nMOQ : 40PC",
+      "cover_image": "PRODUCTS/LR Mens Mars Collar/1.jpeg",
+      "images": [
+        "PRODUCTS/LR Mens Mars Collar/1.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/2.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/3.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/4.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/5.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/6.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/7.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/8.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/9.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/10.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/11.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/12.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/13.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/14.jpeg",
+        "PRODUCTS/LR Mens Mars Collar/15.jpeg"
+      ],
+      "variant_count": 15
+    },
+    {
+      "id": "m-one-ladies-3-4th-3xl-5xl",
+      "name": "M-one ladies 3 4th 3XL-5XL",
+      "description": "Style : ladies 3/4th \nFabric : 100% cotton loop knit\nSize : 3XL to 5XL \nRatio : 2:2:2\nMOQ : 27(24+3) pcs",
+      "cover_image": "PRODUCTS/M-one ladies 3 4th 3XL-5XL/2.jpeg",
+      "images": [
+        "PRODUCTS/M-one ladies 3 4th 3XL-5XL/2.jpeg",
+        "PRODUCTS/M-one ladies 3 4th 3XL-5XL/3.jpeg",
+        "PRODUCTS/M-one ladies 3 4th 3XL-5XL/5.jpeg",
+        "PRODUCTS/M-one ladies 3 4th 3XL-5XL/6.jpeg",
+        "PRODUCTS/M-one ladies 3 4th 3XL-5XL/7.jpeg"
+      ],
+      "variant_count": 5
+    },
+    {
+      "id": "m-one-ladies-3-4th-m-xxl",
+      "name": "M-one ladies 3 4th M-XXL",
+      "description": "Style : ladies 3/4th \nFabric : 100% cotton loop knit\nSize : M to XXL \nRatio : 2:2:2:2\nMOQ : 35(32+3) pcs",
+      "cover_image": "PRODUCTS/M-one ladies 3 4th M-XXL/1.jpeg",
+      "images": [
+        "PRODUCTS/M-one ladies 3 4th M-XXL/1.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/2.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/3.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/4.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/5.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/6.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/7.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/8.jpeg",
+        "PRODUCTS/M-one ladies 3 4th M-XXL/9.jpeg"
+      ],
+      "variant_count": 9
+    }
+  ]
+}
